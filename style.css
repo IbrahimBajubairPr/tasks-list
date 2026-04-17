@@ -16,6 +16,7 @@ body {
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     width: 100%;
     max-width: 400px;
+    margin: 0 15px;
     text-align: center;
 }
 
@@ -77,4 +78,14 @@ header h1 {
     padding: 5px 10px;
     border-radius: 4px;
     cursor: pointer;
+}
+footer{
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+}
+footer a{
+    color: #fff;
 }
